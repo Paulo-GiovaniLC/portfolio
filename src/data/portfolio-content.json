@@ -1,0 +1,130 @@
+{
+  "historico_hardware": {
+    "tituloPopup": "Hardware e suporte",
+    "subtitulo": "Onde tudo começou",
+    "itens": {
+      "01": "Montagem e Manutenção de Microcomputadores",
+      "02": "Ferramentas para Manutenção Avançada",
+      "03": "Montagem e Manutenção de Microcomputadores",
+      "04": "Manutenção de Notebook"
+    }
+  },
+  "historico_sistemas": {
+    "tituloPopup": "Sistemas e servidores",
+    "subtitulo": "Infraestrutura",
+    "itens": {
+      "01": "Windows/95 Word Access Excel Power Point Digitação e Internet",
+      "02": "Configurando e resolução de Problemas com Computação Móvel",
+      "03": "Windows vista",
+      "04": "Utilizando e Configurando o Windows Phone 8",
+      "05": "Configurando o Windows 8: exame 70-687",
+      "06": "Instalando e Configurando o Hyper-V",
+      "07": "Aprenda a Licenciar seu Ambiente",
+      "08": "Fundamentos de computação em nuvem",
+      "09": "MS-MVA TOP 10 Recursos do Windows 10",
+      "10": "Sistemas Operacionais",
+      "11": "LPI Linux Essentials: Preparatório para a Certificação",
+      "12": "Proxmox VE 8.x - do Básico ao avançado [v2026]",
+      "13": "Formação Windows Server 2025 - 100% Prática, sem enrolação!",
+      "14": "Formação Windows Server 2025 - Avançada !100% Prática!"
+    }
+  },
+  "historico_redes": {
+    "tituloPopup": "Redes e segurança",
+    "subtitulo": "Conectividade",
+    "itens": {
+      "01": "Redes Locais",
+      "02": "Sistemas de Conectividade",
+      "03": "Redes Remotas de Computadores",
+      "04": "Redes de Computadores Completo - Do Básico ao Avançado",
+      "05": "Curso de Cibersegurança: Do 0 ao Kali Linux (Ethical hacker)"
+    }
+  },
+  "historico_programacao": {
+    "tituloPopup": "Programação e banco de dados",
+    "subtitulo": "Desenvolvimento",
+    "itens": {
+      "01": "Curso de HTML",
+      "02": "Fundamentos do Desenvolvimento de Software",
+      "03": "Sites Fixos com Internet Explorer 9",
+      "04": "HTML5 - Homologado pelo W3C",
+      "05": "Introdução ao Desenvolvimento para Windows 8",
+      "06": "HTML5 - Homologado pelo W3C",
+      "07": "Aprenda e Domine a Linguagem C",
+      "08": "Curso completo de C e C++ - Iniciante ao Avançado",
+      "09": "PHP Exceptions: Trabalhando com exceções em PHP",
+      "10": "Preparando o ambiente para programar em PHP",
+      "11": "Introdução ao PHP",
+      "12": "O que é PHP?",
+      "13": "Criando Minha primeira aplicação em Delphi",
+      "14": "O que é Delphi?",
+      "15": "Começando no Delphi: Controles visuais",
+      "16": "ListView no Delphi: Como Listar Objetos",
+      "17": "Delphi para Iniciantes",
+      "18": "Curso de MySQL: Introdução ao Banco de Dados",
+      "19": "HTML5 e CSS Aprendendo criar sites do zero na pratica",
+      "20": "Algoritmos e Lógica de programação do Zero ao avançado",
+      "21": "Git e GitHub do zero ao avançado",
+      "22": "Javascript Curso completo aprenda do zero ao avançado",
+      "23": "Programação em Python do básico ao avançado",
+      "24": "Programação Concorrente e Assíncrona com Python",
+      "25": "FastAPI - APIs Modernas e Assíncronas com Python",
+      "26": "SQL Alchemy: Essencial",
+      "27": "Visualização de dados com python"
+    }
+  },
+  "atuais_desenvolvimento": {
+    "tituloPopup": "Dev Full Stack do futuro: do zero com IA",
+    "subtitulo": "Formação em andamento",
+    "itens": {
+      "01": "Entendendo a carreira Dev Full Stack do futuro do zero com IA",
+      "02": "Internet entendendo os fundamentos da web",
+      "03": "HTML e CSS ambiente, estrutura e estilo",
+      "04": "HTML e CSS formulários, SEO e acessibilidade",
+      "05": "HTML e CSS responsividade em layouts",
+      "06": "JavaScript aprendendo a programar",
+      "07": "JavaScript DOM, eventos e requisições",
+      "08": "React aprenda a pensar em componentes",
+      "09": "React construa uma aplicação front-end completa",
+      "10": "Checkpoint Dev Full Stack do futuro do zero com IA - Nível 1",
+      "11": "Nível 1 — Front-end com JavaScript e React"
+    }
+  },
+  "atuais_devops": {
+    "tituloPopup": "Engenharia DevOps",
+    "subtitulo": "Formação em andamento",
+    "itens": {}
+  },
+  "atuais_java": {
+    "tituloPopup": "Desenvolvimento Back-End Java",
+    "subtitulo": "Formação em andamento",
+    "itens": {
+      "01": "Pensamento computacional: fundamentos da computação e lógica de programação",
+      "02": "Java: sua primeira aplicação"
+    }
+  },
+  "atuais_sre": {
+    "tituloPopup": "Site Reliability Engineering",
+    "subtitulo": "Formação em andamento",
+    "itens": {}
+  },
+  "atuais_platform": {
+    "tituloPopup": "Platform Engineering",
+    "subtitulo": "Formação em andamento",
+    "itens": {}
+  },
+  "diplomas": {
+    "tituloPopup": "Formação acadêmica",
+    "subtitulo": "Graduação e pós-graduação",
+    "itens": {
+      "01": "Graduação: Gestão da Tecnologia da Informação",
+      "02": "Pós: Web Development",
+      "03": "Pós: Desenvolvimento Full Stack"
+    }
+  },
+  "projetos": {
+    "tituloPopup": "Projetos",
+    "subtitulo": "Experiências práticas",
+    "itens": {}
+  }
+}

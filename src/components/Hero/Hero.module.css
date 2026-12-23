@@ -1,0 +1,190 @@
+.hero {
+  width: var(--container-width);
+  margin: 1.25rem auto 3.5rem;
+}
+
+.container {
+  width: 100%;
+}
+
+.introducao {
+  margin-bottom: 1rem;
+  padding: 0.5rem 0;
+}
+
+.etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+
+  color: var(--accent-cyan);
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.etiqueta::before {
+  content: "";
+
+  width: 28px;
+  height: 2px;
+
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent-cyan), transparent);
+}
+
+.introducao h2 {
+  max-width: 1100px;
+  margin-top: 0;
+
+  color: var(--text-primary);
+
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.introducao h2 span {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-blue));
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.introducao p {
+  max-width: 1180px;
+  margin-top: 0.65rem;
+
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.secao {
+  margin-top: 1.5rem;
+}
+
+.secaoAtual {
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.tituloSecao {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.15rem;
+}
+
+.tituloSecao h3 {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  line-height: 1.25;
+}
+
+.tituloSecao > p {
+  max-width: 1180px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.etiquetaSecao {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--accent-cyan);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(var(--hero-columns), minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+/* Única animação de entrada da página: os cards sobem em sequência */
+.grade > * {
+  animation: subir 0.7s var(--ease-out) both;
+}
+
+.grade > :nth-child(1) {
+  animation-delay: 0.15s;
+}
+
+.grade > :nth-child(2) {
+  animation-delay: 0.25s;
+}
+
+.grade > :nth-child(3) {
+  animation-delay: 0.35s;
+}
+
+.grade > :nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.grade > :nth-child(n + 5) {
+  animation-delay: 0.55s;
+}
+
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grade > * {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    width: 94%;
+    margin-top: 1.75rem;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .tituloSecao {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .tituloSecao > p {
+    max-width: none;
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}

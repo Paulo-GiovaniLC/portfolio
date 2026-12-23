@@ -1,0 +1,284 @@
+{
+  "historico_hardware": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./historico_hardware/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./historico_hardware/02.jpg"
+    },
+    {
+      "nome": "03.jpg",
+      "caminho": "./historico_hardware/03.jpg"
+    },
+    {
+      "nome": "04.jpg",
+      "caminho": "./historico_hardware/04.jpg"
+    }
+  ],
+  "historico_sistemas": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./historico_sistemas/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./historico_sistemas/02.jpg"
+    },
+    {
+      "nome": "03.jpg",
+      "caminho": "./historico_sistemas/03.jpg"
+    },
+    {
+      "nome": "04.jpg",
+      "caminho": "./historico_sistemas/04.jpg"
+    },
+    {
+      "nome": "05.jpg",
+      "caminho": "./historico_sistemas/05.jpg"
+    },
+    {
+      "nome": "06.jpg",
+      "caminho": "./historico_sistemas/06.jpg"
+    },
+    {
+      "nome": "07.jpg",
+      "caminho": "./historico_sistemas/07.jpg"
+    },
+    {
+      "nome": "08.jpg",
+      "caminho": "./historico_sistemas/08.jpg"
+    },
+    {
+      "nome": "09.jpg",
+      "caminho": "./historico_sistemas/09.jpg"
+    },
+    {
+      "nome": "10.jpg",
+      "caminho": "./historico_sistemas/10.jpg"
+    },
+    {
+      "nome": "11.jpg",
+      "caminho": "./historico_sistemas/11.jpg"
+    },
+    {
+      "nome": "12.jpg",
+      "caminho": "./historico_sistemas/12.jpg"
+    },
+    {
+      "nome": "13.jpg",
+      "caminho": "./historico_sistemas/13.jpg"
+    },
+    {
+      "nome": "14.jpg",
+      "caminho": "./historico_sistemas/14.jpg"
+    }
+  ],
+  "historico_redes": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./historico_redes/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./historico_redes/02.jpg"
+    },
+    {
+      "nome": "03.jpg",
+      "caminho": "./historico_redes/03.jpg"
+    },
+    {
+      "nome": "04.jpg",
+      "caminho": "./historico_redes/04.jpg"
+    },
+    {
+      "nome": "05.jpg",
+      "caminho": "./historico_redes/05.jpg"
+    }
+  ],
+  "historico_programacao": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./historico_programacao/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./historico_programacao/02.jpg"
+    },
+    {
+      "nome": "03.jpg",
+      "caminho": "./historico_programacao/03.jpg"
+    },
+    {
+      "nome": "04.jpg",
+      "caminho": "./historico_programacao/04.jpg"
+    },
+    {
+      "nome": "05.jpg",
+      "caminho": "./historico_programacao/05.jpg"
+    },
+    {
+      "nome": "06.jpg",
+      "caminho": "./historico_programacao/06.jpg"
+    },
+    {
+      "nome": "07.jpg",
+      "caminho": "./historico_programacao/07.jpg"
+    },
+    {
+      "nome": "08.jpg",
+      "caminho": "./historico_programacao/08.jpg"
+    },
+    {
+      "nome": "09.jpg",
+      "caminho": "./historico_programacao/09.jpg"
+    },
+    {
+      "nome": "10.jpg",
+      "caminho": "./historico_programacao/10.jpg"
+    },
+    {
+      "nome": "11.jpg",
+      "caminho": "./historico_programacao/11.jpg"
+    },
+    {
+      "nome": "12.jpg",
+      "caminho": "./historico_programacao/12.jpg"
+    },
+    {
+      "nome": "13.jpg",
+      "caminho": "./historico_programacao/13.jpg"
+    },
+    {
+      "nome": "14.jpg",
+      "caminho": "./historico_programacao/14.jpg"
+    },
+    {
+      "nome": "15.jpg",
+      "caminho": "./historico_programacao/15.jpg"
+    },
+    {
+      "nome": "16.jpg",
+      "caminho": "./historico_programacao/16.jpg"
+    },
+    {
+      "nome": "17.jpg",
+      "caminho": "./historico_programacao/17.jpg"
+    },
+    {
+      "nome": "18.jpg",
+      "caminho": "./historico_programacao/18.jpg"
+    },
+    {
+      "nome": "19.jpg",
+      "caminho": "./historico_programacao/19.jpg"
+    },
+    {
+      "nome": "20.jpg",
+      "caminho": "./historico_programacao/20.jpg"
+    },
+    {
+      "nome": "21.jpg",
+      "caminho": "./historico_programacao/21.jpg"
+    },
+    {
+      "nome": "22.jpg",
+      "caminho": "./historico_programacao/22.jpg"
+    },
+    {
+      "nome": "23.jpg",
+      "caminho": "./historico_programacao/23.jpg"
+    },
+    {
+      "nome": "24.jpg",
+      "caminho": "./historico_programacao/24.jpg"
+    },
+    {
+      "nome": "25.jpg",
+      "caminho": "./historico_programacao/25.jpg"
+    },
+    {
+      "nome": "26.jpg",
+      "caminho": "./historico_programacao/26.jpg"
+    },
+    {
+      "nome": "27.jpg",
+      "caminho": "./historico_programacao/27.jpg"
+    }
+  ],
+  "atuais_desenvolvimento": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./atuais_desenvolvimento/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./atuais_desenvolvimento/02.jpg"
+    },
+    {
+      "nome": "03.jpg",
+      "caminho": "./atuais_desenvolvimento/03.jpg"
+    },
+    {
+      "nome": "04.jpg",
+      "caminho": "./atuais_desenvolvimento/04.jpg"
+    },
+    {
+      "nome": "05.jpg",
+      "caminho": "./atuais_desenvolvimento/05.jpg"
+    },
+    {
+      "nome": "06.jpg",
+      "caminho": "./atuais_desenvolvimento/06.jpg"
+    },
+    {
+      "nome": "07.jpg",
+      "caminho": "./atuais_desenvolvimento/07.jpg"
+    },
+    {
+      "nome": "08.jpg",
+      "caminho": "./atuais_desenvolvimento/08.jpg"
+    },
+    {
+      "nome": "09.jpg",
+      "caminho": "./atuais_desenvolvimento/09.jpg"
+    },
+    {
+      "nome": "10.jpg",
+      "caminho": "./atuais_desenvolvimento/10.jpg"
+    },
+    {
+      "nome": "11.jpg",
+      "caminho": "./atuais_desenvolvimento/11.jpg"
+    }
+  ],
+  "atuais_java": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./atuais_java/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./atuais_java/02.jpg"
+    }
+  ],
+  "atuais_devops": [],
+  "atuais_sre": [],
+  "atuais_platform": [],
+  "diplomas": [
+    {
+      "nome": "01.jpg",
+      "caminho": "./diplomas/01.jpg"
+    },
+    {
+      "nome": "02.jpg",
+      "caminho": "./diplomas/02.jpg"
+    },
+    {
+      "nome": "03.jpg",
+      "caminho": "./diplomas/03.jpg"
+    }
+  ],
+  "projetos": []
+}

@@ -1,0 +1,479 @@
+/* ---------- Header flutuante ---------- */
+.header {
+  position: relative;
+  overflow: hidden;
+
+  width: var(--container-width);
+  margin: 1rem auto 0;
+  padding: 1rem 1.5rem;
+
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    var(--bg-secondary) 0%,
+    var(--bg-primary) 100%
+  );
+
+  border: 1px solid var(--border-color);
+  box-shadow: 0 16px 36px -24px rgba(0, 0, 0, 0.8);
+
+  animation: entrar 0.7s var(--ease-out) both;
+}
+
+/* Grade tecnológica */
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(var(--border-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border-color) 1px, transparent 1px);
+  background-size: 36px 36px;
+  opacity: 0.12;
+
+  mask-image: radial-gradient(ellipse at 15% 50%, #000 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(
+    ellipse at 15% 50%,
+    #000 0%,
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+/* Brilho ciano */
+.header::after {
+  content: "";
+  position: absolute;
+  top: -110px;
+  left: -70px;
+
+  width: 320px;
+  height: 320px;
+
+  background: radial-gradient(circle, var(--ambient-cyan) 0%, transparent 70%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Layout ---------- */
+.container {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(300px, 0.75fr);
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+
+  min-width: 0;
+}
+
+/* ---------- Foto ---------- */
+.fotoWrapper {
+  position: relative;
+  isolation: isolate;
+  flex-shrink: 0;
+
+  width: 104px;
+  height: 104px;
+  padding: 3px;
+
+  border-radius: 50%;
+  box-shadow: 0 0 18px var(--ambient-cyan);
+}
+
+.fotoWrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-cyan), var(--blue-main));
+}
+
+.foto {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+
+  border: 3px solid var(--bg-primary);
+  background: var(--bg-primary);
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ---------- Nome ---------- */
+.nome {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+
+  background: linear-gradient(
+    90deg,
+    var(--text-primary) 35%,
+    var(--accent-cyan) 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.linhaDecorativa {
+  width: 56px;
+  height: 3px;
+
+  margin: 0.8rem 0 0.95rem;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    var(--accent-cyan),
+    var(--blue-main),
+    var(--accent-green)
+  );
+}
+
+/* ---------- Contatos: 2 colunas, e-mail/telefone e links alinhados ---------- */
+.contatos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-content: start;
+  gap: 0.55rem 1.5rem;
+
+  list-style: none;
+}
+
+.contatos li {
+  min-width: 0;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+
+  transition: color 0.25s ease;
+}
+
+.rotulo {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.icone {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  width: 32px;
+  height: 32px;
+
+  border-radius: 9px;
+
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+
+  color: var(--accent-cyan);
+  font-size: 0.85rem;
+
+  transition:
+    background-color 0.25s ease,
+    box-shadow 0.25s ease,
+    color 0.25s ease;
+}
+
+.link:hover {
+  color: var(--text-primary);
+}
+
+.link:hover .icone {
+  background-color: var(--blue-main);
+  color: #fff;
+  box-shadow: 0 0 16px var(--ambient-cyan);
+}
+
+.link:focus-visible {
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.curriculo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+
+  margin-top: 0.9rem;
+  padding: 0.55rem 0.85rem;
+
+  border: 1px solid var(--image-border);
+  border-radius: 999px;
+
+  color: var(--accent-cyan);
+  font-size: 0.82rem;
+  font-weight: 700;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.curriculo:hover {
+  background-color: var(--blue-main);
+  color: #fff;
+  box-shadow: 0 0 16px var(--ambient-cyan);
+}
+
+.curriculo:focus-visible {
+  outline-offset: 4px;
+}
+
+/* ---------- Painel de tecnologias ---------- */
+.painel {
+  position: relative;
+  overflow: hidden;
+
+  padding: 1rem 1.25rem;
+
+  border-radius: 18px;
+
+  background: linear-gradient(145deg, var(--bg-card), var(--bg-secondary));
+
+  border: 1px solid var(--border-color);
+  box-shadow: 0 12px 30px -22px rgba(0, 0, 0, 0.8);
+}
+
+.painel::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+
+  width: 220px;
+  height: 220px;
+
+  background: radial-gradient(circle, var(--ambient-cyan), transparent 70%);
+  filter: blur(35px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.cargo {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  color: var(--text-primary);
+
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.cargo span {
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-blue));
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.divisor {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  height: 1px;
+
+  margin: 1rem 0;
+
+  background: linear-gradient(90deg, var(--accent-cyan), transparent);
+  opacity: 0.4;
+}
+
+.listaTecnologias {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+
+  list-style: none;
+}
+
+.tecnologia {
+  --tech: var(--accent-cyan);
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  padding: 0.5rem 0.7rem;
+
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+
+  background-color: var(--surface-control);
+
+  color: var(--text-secondary);
+
+  font-size: 0.76rem;
+  font-weight: 600;
+
+  transition:
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease,
+    color 0.25s ease;
+}
+
+.tecnologia:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-card);
+  border-color: color-mix(in srgb, var(--tech) 65%, transparent);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--tech) 28%, transparent);
+}
+
+.iconeTecnologia {
+  color: var(--tech);
+  font-size: 1.05rem;
+}
+
+.javascript {
+  --tech: #f7df1e;
+}
+
+.typescript {
+  --tech: #3b8be0;
+}
+
+.react {
+  --tech: #61dafb;
+}
+
+.java {
+  --tech: #f89820;
+}
+
+.spring {
+  --tech: #6db33f;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1100px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    width: 94%;
+    padding: 1.25rem 1rem;
+    border-radius: 20px;
+  }
+
+  .perfil {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .linhaDecorativa {
+    margin: 0.8rem auto 1rem;
+  }
+
+  .curriculo {
+    margin-top: 1rem;
+  }
+
+  .contatos {
+    justify-content: center;
+    width: 100%;
+    max-width: 330px;
+    gap: 0.55rem;
+  }
+
+  .cargo {
+    align-items: center;
+    text-align: center;
+  }
+
+  .listaTecnologias {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .contatos {
+    grid-template-columns: max-content;
+    margin: 0 auto;
+  }
+
+  .contatos li,
+  .link {
+    width: 100%;
+  }
+
+  .link {
+    justify-content: flex-start;
+  }
+
+  .rotulo {
+    text-align: left;
+  }
+}
+
+@media (max-width: 420px) {
+  .link {
+    font-size: 0.78rem;
+  }
+
+  .tecnologia {
+    font-size: 0.7rem;
+    padding: 0.45rem 0.6rem;
+  }
+}
