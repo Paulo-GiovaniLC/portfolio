@@ -1,0 +1,45 @@
+
+# Dependencias
+node_modules/
+
+# Builds locais
+dist/
+dist-ssr/
+build/
+
+# Controle de versao
+.git/
+.gitignore
+
+# Configuracoes locais
+.vscode/
+.idea/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Cache
+.cache/
+.vite/
+coverage/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporarios
+*.tmp
+*.bak
+*.swp
+*.swo
