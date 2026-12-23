@@ -15,48 +15,49 @@ permissions:
   contents: read
   packages: write
 
+# Evita duas implantacoes simultaneas.
+# Uma execucao nao cancela outra que ja esteja em andamento.
 concurrency:
   group: portfolio-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ghcr.io/paulo-giovanilc/portfolio
 
 jobs:
+
+  # ==========================================
+  # JOB 1 - VALIDAR E PUBLICAR IMAGEM
+  # ==========================================
+
   build-and-publish:
     name: Validate and Publish Docker Image
     runs-on: ubuntu-latest
 
     steps:
-      # 1. Baixa o codigo do repositorio
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # 2. Configura o Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 26
           cache: npm
 
-      # 3. Instala as dependencias
       - name: Install dependencies
         run: npm ci
 
-      # 4. Verifica o codigo
       - name: Run ESLint
         run: npm run lint
 
-      # 5. Valida o build React + Vite
       - name: Build application
         run: npm run build
 
-      # 6. Configura o Docker Buildx
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
-      # 7. Autentica no GitHub Container Registry
       - name: Login to GitHub Container Registry
         if: github.event_name != 'pull_request'
         uses: docker/login-action@v3
@@ -65,7 +66,6 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      # 8. Define as tags da imagem
       - name: Docker metadata
         id: meta
         uses: docker/metadata-action@v5
@@ -75,7 +75,6 @@ jobs:
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha,prefix=sha-
 
-      # 9. Constroi e publica a imagem
       - name: Build and push Docker image
         uses: docker/build-push-action@v6
         with:
@@ -86,3 +85,71 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+  # ==========================================
+  # JOB 2 - DEPLOY AUTOMATICO NA VPS
+  # ==========================================
+
+  deploy:
+    name: Deploy to VPS
+    runs-on: ubuntu-latest
+
+    needs:
+      - build-and-publish
+
+    # Deploy somente na branch main.
+    # Pull requests nunca fazem deploy.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' ||
+       github.event_name == 'workflow_dispatch')
+
+    steps:
+
+      - name: Configure SSH agent
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.VPS_SSH_KEY }}
+
+      - name: Configure VPS host verification
+        env:
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          set -e
+
+          mkdir -p "$HOME/.ssh"
+          chmod 700 "$HOME/.ssh"
+
+          printf '%s\n' "$VPS_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+
+          chmod 600 "$HOME/.ssh/known_hosts"
+
+          echo "Chave publica da VPS configurada."
+
+      - name: Validate SSH connection
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+        run: |
+          set -e
+
+          ssh \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o ConnectTimeout=20 \
+            "$VPS_USER@$VPS_HOST" \
+            "echo 'Conexao SSH validada com sucesso.'"
+
+      - name: Deploy application on VPS
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+        run: |
+          set -e
+
+          ssh \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o ConnectTimeout=20 \
+            "$VPS_USER@$VPS_HOST" \
+            "bash /opt/pgsys/projects/portfolio/deploy.sh"
