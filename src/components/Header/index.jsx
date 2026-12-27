@@ -1,8 +1,8 @@
 import {
   FaFileAlt,
-  FaFolderOpen,
   FaInfinity,
   FaJava,
+  FaLaptopCode,
 } from "react-icons/fa";
 
 import { SiSpringboot } from "react-icons/si";
@@ -67,7 +67,9 @@ function PainelTecnologias() {
 
       <div className={styles.divisor}></div>
 
-      <p className={styles.rotuloTecnologias}>Foco da transição</p>
+      <p className={styles.rotuloTecnologias}>
+        Estudos voltados à transição profissional e ao desenvolvimento contínuo de competências
+      </p>
 
       <ul className={styles.listaTecnologias}>
         {tecnologias.map(({ id, nome, icon: Icon, classe }) => (
@@ -89,7 +91,7 @@ function Header() {
     <header className={styles.header}>
       <nav className={styles.navegacao} aria-label="Navegação principal">
         <a className={styles.marca} href="#portfolio" aria-label="Ir para o início do portfólio">
-          <FaFolderOpen className={styles.marcaIcone} aria-hidden="true" />
+          <FaLaptopCode className={styles.marcaIcone} aria-hidden="true" />
           <small>Portfólio</small>
         </a>
 
@@ -99,6 +101,10 @@ function Header() {
           <a href="#trajetoria">Trajetória</a>
           <a href="#formacao">Formação</a>
           <a href="#contatos">Contato</a>
+          <a className={styles.curriculo} href="#curriculo">
+            <FaFileAlt aria-hidden="true" />
+            Ver currículo online
+          </a>
         </div>
       </nav>
 
@@ -123,11 +129,6 @@ function Header() {
             <div className={styles.linhaDecorativa}></div>
 
             <ListaContatos />
-
-            <a className={styles.curriculo} href="#curriculo">
-              <FaFileAlt aria-hidden="true" />
-              Ver currículo online
-            </a>
           </div>
         </div>
 

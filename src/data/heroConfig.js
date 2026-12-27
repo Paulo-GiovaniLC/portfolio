@@ -111,10 +111,11 @@ const heroConfig = {
           "id": "projetos",
           "categoria": "projetos",
           "titulo": "Projetos",
-          "subtitulo": "Experiências práticas",
-          "descricao": "Projetos práticos que integram desenvolvimento de software, bancos de dados, infraestrutura e automação, demonstrando a aplicação dos conhecimentos adquiridos ao longo da minha trajetória.",
+          "subtitulo": "Projetos pessoais e estudos aplicados",
+          "descricao": "Conheça os projetos que desenvolvo e as tecnologias que aplico para transformar meus estudos em experiências práticas.",
           "botao": "Ver projetos",
-          "statusSemConteudo": "Em estudo e pesquisa"
+          "statusSemConteudo": "Ainda não há projetos cadastrados",
+          "unidadeQuantidade": "projeto"
         }
       ]
     }

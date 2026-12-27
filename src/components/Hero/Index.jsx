@@ -21,6 +21,14 @@ function buscarTitulo(categoria, nome) {
   return titulos[nome] || titulos[semExtensao(nome)] || "";
 }
 
+function quantidadeDoCard(card) {
+  if (card.categoria === "projetos") {
+    return conteudo.projetos?.projetos?.length || 0;
+  }
+
+  return (arquivosData[card.categoria] || []).length;
+}
+
 function Hero() {
   const [cardAtivo, setCardAtivo] = useState(null);
   const [indice, setIndice] = useState(0);
@@ -96,7 +104,7 @@ function Hero() {
                 <Card
                   key={card.id}
                   card={card}
-                  quantidade={(arquivosData[card.categoria] || []).length}
+                  quantidade={quantidadeDoCard(card)}
                   onOpen={() => abrirCard(card)}
                   destaque={secao.id === "atual"}
                 />

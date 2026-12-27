@@ -317,10 +317,253 @@
   font-size: 0.88rem;
 }
 
+/* ---------- Catálogo e detalhes dos projetos ---------- */
+.catalogoProjetos {
+  display: grid;
+  gap: 0.9rem;
+  padding: 0.5rem;
+}
+
+.listaProjetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+  gap: 0.8rem;
+  list-style: none;
+}
+
+.cartaoProjeto {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  align-items: start;
+  gap: 0.85rem;
+  padding: 0.85rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 0 0, var(--ambient-cyan), transparent 55%),
+    var(--bg-primary);
+}
+
+.visualProjeto {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-secondary);
+  color: var(--accent-cyan);
+  font-size: 1.8rem;
+}
+
+.visualProjeto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.conteudoProjeto {
+  min-width: 0;
+}
+
+.numeroProjeto {
+  color: var(--accent-cyan);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.conteudoProjeto h3 {
+  margin-top: 0.2rem;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+}
+
+.subtituloProjeto {
+  margin-top: 0.2rem;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.resumoProjeto {
+  margin-top: 0.4rem;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.tagsProjeto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+  list-style: none;
+}
+
+.tagsProjeto li {
+  padding: 0.22rem 0.45rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.65rem;
+}
+
+.botaoProjeto,
+.voltarProjetos {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 0;
+  background: transparent;
+  color: var(--accent-cyan);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botaoProjeto {
+  margin-top: 0.7rem;
+}
+
+.botaoProjeto span {
+  transition: transform 0.2s ease;
+}
+
+.botaoProjeto:hover span {
+  transform: translateX(3px);
+}
+
+.voltarProjetos {
+  justify-self: start;
+  padding: 0.35rem 0;
+}
+
+.linksProjeto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.linksProjeto a {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--accent-cyan);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.linksProjeto a:hover {
+  border-color: var(--accent-cyan);
+  background: var(--bg-secondary);
+}
+
+.detalhesProjeto {
+  display: grid;
+  gap: 0.9rem;
+  padding: 0.5rem;
+}
+
+.introducaoProjeto {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent-cyan);
+  border-radius: 10px;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.etapasProjeto {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  list-style: none;
+}
+
+.etapaProjeto {
+  padding: 0.9rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-primary);
+}
+
+.etapaProjeto h3,
+.tecnologiasProjeto > h3 {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.etapaProjeto p {
+  margin-top: 0.4rem;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.tecnologiasProjeto {
+  padding: 0.9rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--bg-secondary);
+}
+
+.listaTecnologiasProjeto {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.7rem;
+  list-style: none;
+}
+
+.tecnologiaProjeto {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-primary);
+}
+
+.tecnologiaProjeto strong {
+  color: var(--accent-cyan);
+  font-size: 0.78rem;
+}
+
+.tecnologiaProjeto span {
+  color: var(--text-secondary);
+  font-size: 0.74rem;
+  line-height: 1.45;
+}
+
 /* ---------- Responsivo ---------- */
 @media (max-width: 600px) {
   .overlay {
     padding: 0.5rem;
+  }
+
+  .etapasProjeto,
+  .listaTecnologiasProjeto {
+    grid-template-columns: 1fr;
+  }
+
+  .cartaoProjeto {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 0.65rem;
+    padding: 0.7rem;
+  }
+
+  .visualProjeto {
+    width: 64px;
+    font-size: 1.45rem;
   }
 
   .visualizador {

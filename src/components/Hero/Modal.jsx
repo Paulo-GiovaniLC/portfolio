@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { FaArrowLeft, FaLaptopCode } from "react-icons/fa";
 import styles from "./Modal.module.css";
 
 const FOCAVEIS =
@@ -30,6 +31,133 @@ function Imagem({ src, alt }) {
   );
 }
 
+function ListaProjetos({ projetos, descricao, onSelect }) {
+  return (
+    <div className={styles.catalogoProjetos}>
+      <p id="modal-informacoes" className={styles.introducaoProjeto}>
+        {descricao}
+      </p>
+
+      <ul className={styles.listaProjetos}>
+        {projetos.map((projeto, indice) => (
+          <li key={projeto.id} className={styles.cartaoProjeto}>
+            <div className={styles.visualProjeto} aria-hidden={!projeto.imagem}>
+              {projeto.imagem ? (
+                <img
+                  src={projeto.imagem}
+                  alt={`Prévia de ${projeto.titulo}`}
+                  loading="lazy"
+                />
+              ) : (
+                <FaLaptopCode aria-hidden="true" />
+              )}
+            </div>
+
+            <div className={styles.conteudoProjeto}>
+              <span className={styles.numeroProjeto}>
+                Projeto {String(indice + 1).padStart(2, "0")}
+              </span>
+              <h3>{projeto.titulo}</h3>
+              {projeto.subtitulo && (
+                <p className={styles.subtituloProjeto}>{projeto.subtitulo}</p>
+              )}
+              {projeto.resumo && (
+                <p className={styles.resumoProjeto}>{projeto.resumo}</p>
+              )}
+
+              {projeto.tecnologias?.length > 0 && (
+                <ul
+                  className={styles.tagsProjeto}
+                  aria-label={`Tecnologias de ${projeto.titulo}`}
+                >
+                  {projeto.tecnologias.slice(0, 4).map(({ nome }) => (
+                    <li key={nome}>{nome}</li>
+                  ))}
+                </ul>
+              )}
+
+              <button
+                type="button"
+                className={styles.botaoProjeto}
+                onClick={() => onSelect(indice)}
+              >
+                Ver detalhes
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function DetalhesProjeto({ projeto, onBack }) {
+  return (
+    <div className={styles.detalhesProjeto}>
+      <button
+        type="button"
+        className={styles.voltarProjetos}
+        onClick={onBack}
+      >
+        <FaArrowLeft aria-hidden="true" />
+        Todos os projetos
+      </button>
+
+      <p id="modal-informacoes" className={styles.introducaoProjeto}>
+        {projeto.introducao}
+      </p>
+
+      {projeto.etapas?.length > 0 && (
+        <ol className={styles.etapasProjeto}>
+          {projeto.etapas.map((etapa) => (
+            <li key={etapa.titulo} className={styles.etapaProjeto}>
+              <h3>{etapa.titulo}</h3>
+              <p>{etapa.descricao}</p>
+            </li>
+          ))}
+        </ol>
+      )}
+
+      {projeto.tecnologias?.length > 0 && (
+        <section
+          className={styles.tecnologiasProjeto}
+          aria-labelledby="tecnologias-projeto-titulo"
+        >
+          <h3 id="tecnologias-projeto-titulo">Tecnologias e ferramentas</h3>
+
+          <ul className={styles.listaTecnologiasProjeto}>
+            {projeto.tecnologias.map((tecnologia) => (
+              <li
+                key={tecnologia.nome}
+                className={styles.tecnologiaProjeto}
+              >
+                <strong>{tecnologia.nome}</strong>
+                <span>{tecnologia.detalhe}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {projeto.links?.length > 0 && (
+        <nav className={styles.linksProjeto} aria-label="Links do projeto">
+          {projeto.links.map(({ nome, url }) => (
+            <a
+              key={url}
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {nome}
+            </a>
+          ))}
+        </nav>
+      )}
+    </div>
+  );
+}
+
 function Modal({
   card,
   textos,
@@ -43,11 +171,15 @@ function Modal({
 }) {
   const item = arquivos[indice];
   const total = arquivos.length;
+  const projetos = textos.projetos || [];
 
   const modalRef = useRef(null);
   const inicioToque = useRef(null);
   const arrastou = useRef(false);
   const miniaturaAtiva = useRef(null);
+  const [indiceProjeto, setIndiceProjeto] = useState(null);
+  const projetoSelecionado =
+    indiceProjeto === null ? null : projetos[indiceProjeto];
 
   /* Mantém a miniatura atual visível na faixa */
   useEffect(() => {
@@ -195,11 +327,13 @@ function Modal({
               data-fundo>
           <div>
             <span className={styles.categoria}>
-              {textos.subtitulo || card.subtitulo}
+              {projetoSelecionado
+                ? `Projeto ${String(indiceProjeto + 1).padStart(2, "0")} de ${String(projetos.length).padStart(2, "0")}`
+                : textos.subtitulo || card.subtitulo}
             </span>
 
             <h2 id="modal-titulo">
-              {textos.tituloPopup || card.titulo}
+              {projetoSelecionado?.titulo || textos.tituloPopup || card.titulo}
             </h2>
           </div>
 
@@ -213,17 +347,30 @@ function Modal({
           </button>
         </header>
 
-        {total === 0 ? (
-          <div className={styles.vazio}>
-            <span aria-hidden="true">◇</span>
+        {projetos.length > 0 ? (
+          projetoSelecionado ? (
+            <DetalhesProjeto
+              projeto={projetoSelecionado}
+              onBack={() => setIndiceProjeto(null)}
+            />
+          ) : (
+            <ListaProjetos
+              projetos={projetos}
+              descricao={textos.descricao}
+              onSelect={setIndiceProjeto}
+            />
+          )
+        ) : total === 0 ? (
+            <div className={styles.vazio}>
+              <span aria-hidden="true">◇</span>
 
-            <h3>{card.statusSemConteudo || "Em estudo e pesquisa"}</h3>
+              <h3>{card.statusSemConteudo || "Em estudo e pesquisa"}</h3>
 
-            <p id="modal-informacoes">
-              Os registros desta área serão reunidos aqui conforme os estudos
-              e projetos avancem.
-            </p>
-          </div>
+              <p id="modal-informacoes">
+                Os registros desta área serão reunidos aqui conforme os estudos
+                e projetos avancem.
+              </p>
+            </div>
         ) : (
           <>
             <div

@@ -25,10 +25,14 @@ const icones = {
   projetos: FaLaptopCode,
 };
 
-function formatarQuantidade(quantidade, statusSemConteudo) {
+function formatarQuantidade(quantidade, statusSemConteudo, unidadeQuantidade) {
   if (quantidade === 0) return statusSemConteudo || "Em estudo e pesquisa";
 
   const numero = String(quantidade).padStart(2, "0");
+
+  if (unidadeQuantidade) {
+    return `${numero} ${quantidade === 1 ? unidadeQuantidade : `${unidadeQuantidade}s`}`;
+  }
 
   return quantidade === 1 ? `${numero} item` : `${numero} itens`;
 }
@@ -65,7 +69,11 @@ function Card({ card, quantidade, onOpen, destaque = false }) {
           </span>
 
           <span className={styles.quantidade}>
-            {formatarQuantidade(quantidade, card.statusSemConteudo)}
+            {formatarQuantidade(
+              quantidade,
+              card.statusSemConteudo,
+              card.unidadeQuantidade
+            )}
           </span>
         </div>
 
