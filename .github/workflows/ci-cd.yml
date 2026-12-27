@@ -95,8 +95,6 @@ jobs:
   deploy:
     name: Deploy to VPS
     runs-on: ubuntu-latest
-    permissions:
-      packages: read
 
     needs:
       - build-and-publish
@@ -148,14 +146,12 @@ jobs:
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           VPS_USER: ${{ secrets.VPS_USER }}
-          DEPLOY_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          DEPLOY_ACTOR: ${{ github.actor }}
         run: |
           set -e
 
-          printf '%s' "$DEPLOY_TOKEN" | ssh \
+          ssh \
             -o BatchMode=yes \
             -o StrictHostKeyChecking=yes \
             -o ConnectTimeout=20 \
             "$VPS_USER@$VPS_HOST" \
-            "export DOCKER_CONFIG=\$(mktemp -d); trap 'test ! -f \"\$DOCKER_CONFIG/config.json\" || unlink \"\$DOCKER_CONFIG/config.json\"; rmdir \"\$DOCKER_CONFIG\"' EXIT; docker login ghcr.io -u '$DEPLOY_ACTOR' --password-stdin && bash /opt/pgsys/projects/portfolio/deploy.sh"
+            "bash /opt/pgsys/projects/portfolio/deploy.sh"
