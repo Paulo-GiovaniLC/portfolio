@@ -154,4 +154,4 @@ jobs:
             -o StrictHostKeyChecking=yes \
             -o ConnectTimeout=20 \
             "$VPS_USER@$VPS_HOST" \
-            "bash /opt/pgsys/projects/portfolio/deploy.sh"
+            "export DOCKER_CONFIG=\$(mktemp -d); trap 'test ! -f \"\$DOCKER_CONFIG/config.json\" || unlink \"\$DOCKER_CONFIG/config.json\"; rmdir \"\$DOCKER_CONFIG\"' EXIT; bash /opt/pgsys/projects/portfolio/deploy.sh"
