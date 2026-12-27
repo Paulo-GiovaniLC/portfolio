@@ -38,7 +38,7 @@
 
   /* Layout */
   --radius: 18px;
-  --container-width: min(94%, 1500px);
+  --container-width: min(94%, 1280px);
 
   /* Movimento */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

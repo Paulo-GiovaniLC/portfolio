@@ -97,6 +97,21 @@ function PainelTecnologias() {
 function Header() {
   return (
     <header className={styles.header}>
+      <nav className={styles.navegacao} aria-label="Navegação principal">
+        <a className={styles.marca} href="#portfolio" aria-label="Ir para o início">
+          <span>PG</span>
+          <small>Portfólio</small>
+        </a>
+
+        <div className={styles.links}>
+          <a href="#sobre">Sobre</a>
+          <a href="#atual">Atuação</a>
+          <a href="#trajetoria">Trajetória</a>
+          <a href="#formacao">Formação</a>
+          <a href="#contatos">Contato</a>
+        </div>
+      </nav>
+
       <div className={styles.container}>
         <div className={styles.perfil}>
           <div className={styles.fotoWrapper}>

@@ -66,7 +66,7 @@ function Hero() {
   return (
     <section className={styles.hero} aria-labelledby="hero-titulo">
       <div className={styles.container}>
-        <div className={styles.introducao}>
+        <div className={styles.introducao} id="sobre">
           <h2 id="hero-titulo">Sobre mim</h2>
           <p>{heroConfig.sobre}</p>
         </div>
@@ -76,6 +76,7 @@ function Hero() {
             key={secao.id}
             className={`${styles.secao} ${secao.id === "atual" ? styles.secaoAtual : ""}`}
             aria-labelledby={`secao-${secao.id}`}
+            id={secao.id}
           >
             <div className={styles.tituloSecao}>
               <div>

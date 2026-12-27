@@ -14,7 +14,7 @@ function voltarAoTopo() {
 
 function Footer() {
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} id="contatos">
       <div className={styles.container}>
         <div className={styles.assinatura}>
           <p className={styles.terminal} aria-label="Infraestrutura, banco de dados e desenvolvimento">
