@@ -124,7 +124,78 @@
   },
   "projetos": {
     "tituloPopup": "Projetos",
-    "subtitulo": "Experiências práticas",
-    "itens": {}
+    "subtitulo": "Projetos pessoais e estudos aplicados",
+    "itens": {},
+    "descricao": "Aqui reúno projetos que demonstram como aplico meus estudos em soluções práticas. Selecione um projeto para conhecer seu contexto, etapas de desenvolvimento e tecnologias.",
+    "projetos": [
+      {
+        "id": "portfolio-profissional",
+        "titulo": "Portfólio profissional",
+        "subtitulo": "Meu primeiro projeto — do desenvolvimento à publicação",
+        "resumo": "Site pessoal criado para apresentar minha trajetória em Tecnologia da Informação, meus estudos e minha evolução profissional.",
+        "introducao": "Este é meu primeiro projeto pessoal de desenvolvimento web. Criei o site para apresentar minha trajetória em Tecnologia da Informação, os conhecimentos que construí e os assuntos que estudo atualmente. O próprio projeto também registra minha evolução prática: planejei o conteúdo, desenvolvi a interface, organizei os materiais e automatizei a publicação.",
+        "etapas": [
+          {
+            "titulo": "Conteúdo e organização",
+            "descricao": "Separei os dados do conteúdo visual. As seções, os cards e seus textos ficam organizados em arquivos de configuração; certificados e imagens são agrupados por categoria. Um script Node.js gera automaticamente o manifesto de arquivos usado pela aplicação."
+          },
+          {
+            "titulo": "Interface e experiência",
+            "descricao": "Construí a interface como componentes React reutilizáveis, com navegação entre seções, currículo visual com impressão em formato A4 e janelas acessíveis para consultar os materiais. O layout se adapta a telas grandes e pequenas."
+          },
+          {
+            "titulo": "Preparação para produção",
+            "descricao": "O Vite prepara os arquivos otimizados do site. O Docker usa etapas separadas: Node.js compila a aplicação e uma imagem Nginx enxuta entrega os arquivos estáticos, sem incluir ferramentas de desenvolvimento na imagem final."
+          },
+          {
+            "titulo": "Validação e publicação",
+            "descricao": "O GitHub Actions executa o ESLint e o build, cria e publica a imagem de produção no GitHub Container Registry (GHCR) e, nos eventos de publicação configurados, conecta-se à VPS por SSH para atualizar o site."
+          }
+        ],
+        "tecnologias": [
+          {
+            "nome": "React",
+            "detalhe": "Componentes e interface interativa."
+          },
+          {
+            "nome": "JavaScript",
+            "detalhe": "Lógica da aplicação e geração do manifesto de imagens."
+          },
+          {
+            "nome": "CSS Modules",
+            "detalhe": "Estilos isolados, responsivos e específicos dos componentes."
+          },
+          {
+            "nome": "React Icons",
+            "detalhe": "Ícones integrados à navegação e ao conteúdo."
+          },
+          {
+            "nome": "Vite",
+            "detalhe": "Ambiente de desenvolvimento e build de produção."
+          },
+          {
+            "nome": "Node.js e npm",
+            "detalhe": "Scripts do projeto, dependências e etapa de build."
+          },
+          {
+            "nome": "ESLint",
+            "detalhe": "Verificação estática do código na rotina de validação."
+          },
+          {
+            "nome": "Docker",
+            "detalhe": "Build multiestágio e empacotamento da aplicação."
+          },
+          {
+            "nome": "Nginx",
+            "detalhe": "Entrega dos arquivos estáticos em produção."
+          },
+          {
+            "nome": "GitHub Actions e GHCR",
+            "detalhe": "Automação da validação, publicação da imagem e deploy."
+          }
+        ],
+        "links": []
+      }
+    ]
   }
 }

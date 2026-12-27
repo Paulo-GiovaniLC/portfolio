@@ -1,11 +1,11 @@
 /* Seções e cards da página. "categoria" é o nome da pasta em public/. */
 const heroConfig = {
-  "sobre": "Comecei meus estudos em Tecnologia da Informação aos 15 anos de idade e iniciei minha atuação profissional na área aos 19 anos. Ao longo dessa trajetória, passei por hardware, redes, suporte e infraestrutura, e hoje atuo como analista de infraestrutura e banco de dados. Paralelamente, venho aprofundando meus conhecimentos em desenvolvimento back-end, com foco em Java e Spring Boot.",
+  "sobre": "Atuo como Analista de Infraestrutura e Banco de Dados e estou direcionando minha trajetória para DevOps e desenvolvimento back-end Java com Spring Boot. Comecei meus estudos em Tecnologia da Informação aos 15 anos e minha atuação profissional na área aos 19. Este portfólio reúne os cursos e conhecimentos que construí ao longo desse percurso, além dos temas que estudo e pesquiso atualmente para essa transição.",
   "secoes": [
     {
       "id": "atual",
-      "titulo": "Onde estou hoje",
-      "texto": "Um registro dos meus estudos, pesquisas e áreas de aprofundamento atuais em Tecnologia da Informação. Aqui reúno conhecimentos que venho desenvolvendo e tecnologias que fazem parte da minha evolução profissional.",
+      "titulo": "Estudos e pesquisas atuais",
+      "texto": "Nesta seção, apresento os temas que estou estudando e pesquisando no momento. Reúno cursos e conhecimentos em desenvolvimento de software, Java, DevOps, SRE e Platform Engineering como parte da minha trajetória de aprendizado em Tecnologia da Informação.",
       "colunas": 3,
       "cards": [
         {
@@ -30,7 +30,8 @@ const heroConfig = {
           "titulo": "Engenharia DevOps",
           "subtitulo": "Infraestrutura, automação e entrega contínua",
           "descricao": "Estudos práticos em containers, automação, cloud e integração contínua.",
-          "botao": "Ver certificados"
+          "botao": "Ver certificados",
+          "statusSemConteudo": "Em curso"
         },
         {
           "id": "atuais_sre",
@@ -38,7 +39,8 @@ const heroConfig = {
           "titulo": "Site Reliability Engineering",
           "subtitulo": "Confiabilidade e disponibilidade",
           "descricao": "Estudos em confiabilidade, observabilidade e operação de sistemas.",
-          "botao": "Ver certificados"
+          "botao": "Ver certificados",
+          "statusSemConteudo": "Em curso"
         },
         {
           "id": "atuais_platform",
@@ -46,46 +48,47 @@ const heroConfig = {
           "titulo": "Platform Engineering",
           "subtitulo": "Plataformas internas e infraestrutura",
           "descricao": "Estudos em plataformas internas, automação e produtividade de desenvolvimento.",
-          "botao": "Ver certificados"
+          "botao": "Ver certificados",
+          "statusSemConteudo": "Em curso"
         }
       ]
     },
     {
       "id": "trajetoria",
       "titulo": "Minha trajetória em TI",
-      "texto": "Um registro da minha caminhada profissional na Tecnologia da Informação, reunindo cursos, certificações e conhecimentos adquiridos em diferentes etapas da minha carreira. Da área técnica e infraestrutura à programação, cada etapa contribuiu para minha formação profissional.",
+      "texto": "Um registro da minha trajetória de aprendizagem em Tecnologia da Informação, reunindo cursos, certificações e conhecimentos adquiridos em diferentes etapas. Da área técnica e infraestrutura à programação, cada etapa contribuiu para minha formação.",
       "colunas": 2,
       "cards": [
         {
           "id": "historico_hardware",
           "categoria": "historico_hardware",
           "titulo": "Hardware e suporte",
-          "subtitulo": "Experiência prática em suporte e hardware",
-          "descricao": "Hardware, manutenção, diagnóstico e suporte técnico em computadores e notebooks.",
+          "subtitulo": "Cursos e conhecimentos de hardware e suporte",
+          "descricao": "Formação em montagem, manutenção, diagnóstico e suporte técnico de computadores e notebooks.",
           "botao": "Ver certificados"
         },
         {
           "id": "historico_sistemas",
           "categoria": "historico_sistemas",
           "titulo": "Sistemas e servidores",
-          "subtitulo": "Sistemas, servidores e virtualização",
-          "descricao": "Administração de sistemas, servidores, virtualização e ambientes em nuvem.",
+          "subtitulo": "Cursos em sistemas, servidores e virtualização",
+          "descricao": "Estudos em sistemas operacionais, administração de servidores, virtualização e ambientes em nuvem.",
           "botao": "Ver certificados"
         },
         {
           "id": "historico_redes",
           "categoria": "historico_redes",
           "titulo": "Redes e segurança",
-          "subtitulo": "Conectividade e fundamentos de segurança",
-          "descricao": "Experiência com conectividade, redes locais e remotas e fundamentos de segurança.",
+          "subtitulo": "Cursos em conectividade e segurança",
+          "descricao": "Estudos em redes locais e remotas, conectividade e fundamentos de segurança.",
           "botao": "Ver certificados"
         },
         {
           "id": "historico_programacao",
           "categoria": "historico_programacao",
           "titulo": "Programação",
-          "subtitulo": "Desenvolvimento e lógica",
-          "descricao": "Estudos e experiências práticas em lógica de programação, desenvolvimento de aplicações e bancos de dados, utilizando Python, JavaScript, C, Delphi, PHP, SQL e Git.",
+          "subtitulo": "Cursos e estudos em desenvolvimento",
+          "descricao": "Cursos e estudos de lógica de programação, desenvolvimento de aplicações e bancos de dados, com Python, JavaScript, C, Delphi, PHP, SQL e Git.",
           "botao": "Ver certificados"
         }
       ]
@@ -108,9 +111,11 @@ const heroConfig = {
           "id": "projetos",
           "categoria": "projetos",
           "titulo": "Projetos",
-          "subtitulo": "Experiências práticas",
-          "descricao": "Projetos práticos que integram desenvolvimento de software, bancos de dados, infraestrutura e automação, demonstrando a aplicação dos conhecimentos adquiridos ao longo da minha trajetória.",
-          "botao": "Ver projetos"
+          "subtitulo": "Projetos pessoais e estudos aplicados",
+          "descricao": "Conheça os projetos que desenvolvo e as tecnologias que aplico para transformar meus estudos em experiências práticas.",
+          "botao": "Ver projetos",
+          "statusSemConteudo": "Ainda não há projetos cadastrados",
+          "unidadeQuantidade": "projeto"
         }
       ]
     }

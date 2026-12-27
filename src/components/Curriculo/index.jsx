@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { FaArrowLeft, FaPrint } from "react-icons/fa";
 
 import curriculo from "../../data/curriculo";
-import fotoPerfil from "../../assets/ProfilePhoto_1.png";
+import fotoPerfil from "../../assets/foto-perfil.png";
 import styles from "./Curriculo.module.css";
 
 function Curriculo() {

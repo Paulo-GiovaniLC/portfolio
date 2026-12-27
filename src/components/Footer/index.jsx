@@ -14,7 +14,7 @@ function voltarAoTopo() {
 
 function Footer() {
   return (
-    <footer className={styles.footer} id="contatos">
+    <footer className={styles.footer}>
       <div className={styles.container}>
         <div className={styles.assinatura}>
           <p className={styles.terminal} aria-label="Infraestrutura, banco de dados e desenvolvimento">
@@ -23,10 +23,6 @@ function Footer() {
             </span>
             <span aria-hidden="true">infraestrutura, banco de dados &amp; desenvolvimento</span>
             <span className={styles.cursor} aria-hidden="true"></span>
-          </p>
-
-          <p className={styles.frase}>
-            Vamos conversar sobre tecnologia, infraestrutura ou desenvolvimento.
           </p>
         </div>
 

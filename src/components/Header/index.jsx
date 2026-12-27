@@ -1,35 +1,17 @@
-import { FaFileAlt, FaJava } from "react-icons/fa";
-
 import {
-  SiJavascript,
-  SiTypescript,
-  SiReact,
-  SiSpringboot,
-} from "react-icons/si";
+  FaFileAlt,
+  FaInfinity,
+  FaJava,
+  FaLaptopCode,
+} from "react-icons/fa";
+
+import { SiSpringboot } from "react-icons/si";
 
 import contatos from "../../data/contatos";
 import styles from "./Header.module.css";
-import fotoPerfil from "../../assets/ProfilePhoto_1.png";
+import fotoPerfil from "../../assets/foto-perfil.png";
 
 const tecnologias = [
-  {
-    id: "javascript",
-    nome: "JavaScript",
-    icon: SiJavascript,
-    classe: "javascript",
-  },
-  {
-    id: "typescript",
-    nome: "TypeScript",
-    icon: SiTypescript,
-    classe: "typescript",
-  },
-  {
-    id: "react",
-    nome: "React",
-    icon: SiReact,
-    classe: "react",
-  },
   {
     id: "java",
     nome: "Java",
@@ -41,6 +23,12 @@ const tecnologias = [
     nome: "Spring Boot",
     icon: SiSpringboot,
     classe: "spring",
+  },
+  {
+    id: "devops",
+    nome: "DevOps",
+    icon: FaInfinity,
+    classe: "devops",
   },
 ];
 
@@ -71,13 +59,17 @@ function ListaContatos() {
 
 function PainelTecnologias() {
   return (
-    <aside className={styles.painel} aria-label="Área de atuação">
+    <aside className={styles.painel} aria-label="Cargo atual e objetivo profissional">
       <h2 className={styles.cargo}>
-        Desenvolvedor
-        <span>Back-end Java & DevOps</span>
+        Analista de Infraestrutura
+        <span>e Banco de Dados</span>
       </h2>
 
       <div className={styles.divisor}></div>
+
+      <p className={styles.rotuloTecnologias}>
+        Estudos voltados à transição profissional e ao desenvolvimento contínuo de competências
+      </p>
 
       <ul className={styles.listaTecnologias}>
         {tecnologias.map(({ id, nome, icon: Icon, classe }) => (
@@ -98,17 +90,21 @@ function Header() {
   return (
     <header className={styles.header}>
       <nav className={styles.navegacao} aria-label="Navegação principal">
-        <a className={styles.marca} href="#portfolio" aria-label="Ir para o início">
-          <span>PG</span>
+        <a className={styles.marca} href="#portfolio" aria-label="Ir para o início do portfólio">
+          <FaLaptopCode className={styles.marcaIcone} aria-hidden="true" />
           <small>Portfólio</small>
         </a>
 
         <div className={styles.links}>
           <a href="#sobre">Sobre</a>
-          <a href="#atual">Atuação</a>
+          <a href="#atual">Estudos atuais</a>
           <a href="#trajetoria">Trajetória</a>
           <a href="#formacao">Formação</a>
           <a href="#contatos">Contato</a>
+          <a className={styles.curriculo} href="#curriculo">
+            <FaFileAlt aria-hidden="true" />
+            Ver currículo online
+          </a>
         </div>
       </nav>
 
@@ -133,11 +129,6 @@ function Header() {
             <div className={styles.linhaDecorativa}></div>
 
             <ListaContatos />
-
-            <a className={styles.curriculo} href="#curriculo">
-              <FaFileAlt aria-hidden="true" />
-              Ver currículo online
-            </a>
           </div>
         </div>
 

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 
 import Header from "./components/Header";
 import Hero from "./components/Hero/Index";
+import Contato from "./components/Contato";
 import Footer from "./components/Footer";
 import Curriculo from "./components/Curriculo";
 
@@ -38,6 +39,7 @@ function App() {
 
           <main id="conteudo-principal">
             <Hero />
+            <Contato />
           </main>
 
           <Footer />
