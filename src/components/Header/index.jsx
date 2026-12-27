@@ -71,13 +71,15 @@ function ListaContatos() {
 
 function PainelTecnologias() {
   return (
-    <aside className={styles.painel} aria-label="Área de atuação">
+    <aside className={styles.painel} aria-label="Cargo atual e tecnologias em estudo">
       <h2 className={styles.cargo}>
-        Desenvolvedor
-        <span>Back-end Java & DevOps</span>
+        Analista de Infraestrutura
+        <span>e Banco de Dados</span>
       </h2>
 
       <div className={styles.divisor}></div>
+
+      <p className={styles.rotuloTecnologias}>Tecnologias em estudo</p>
 
       <ul className={styles.listaTecnologias}>
         {tecnologias.map(({ id, nome, icon: Icon, classe }) => (
@@ -98,14 +100,14 @@ function Header() {
   return (
     <header className={styles.header}>
       <nav className={styles.navegacao} aria-label="Navegação principal">
-        <a className={styles.marca} href="#portfolio" aria-label="Ir para o início">
-          <span>PG</span>
+        <a className={styles.marca} href="#portfolio" aria-label="Paulo Giovani — início">
+          <img className={styles.marcaFoto} src={fotoPerfil} alt="" />
           <small>Portfólio</small>
         </a>
 
         <div className={styles.links}>
           <a href="#sobre">Sobre</a>
-          <a href="#atual">Atuação</a>
+          <a href="#atual">Estudos atuais</a>
           <a href="#trajetoria">Trajetória</a>
           <a href="#formacao">Formação</a>
           <a href="#contatos">Contato</a>

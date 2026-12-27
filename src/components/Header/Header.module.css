@@ -33,18 +33,15 @@
   color: var(--text-primary);
 }
 
-.marca span {
-  display: grid;
-  place-items: center;
+.marcaFoto {
+  display: block;
+  flex: 0 0 38px;
   width: 38px;
   height: 38px;
-  border: 1px solid var(--image-border);
-  border-radius: 11px;
-  background: var(--bg-card);
-  color: var(--accent-cyan);
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  border: 2px solid var(--image-border);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
 }
 
 .marca small {
@@ -356,6 +353,17 @@
 
   background: linear-gradient(90deg, var(--accent-cyan), transparent);
   opacity: 0.4;
+}
+
+.rotuloTecnologias {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0.65rem;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .listaTecnologias {

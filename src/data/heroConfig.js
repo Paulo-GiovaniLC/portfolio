@@ -1,11 +1,11 @@
 /* Seções e cards da página. "categoria" é o nome da pasta em public/. */
 const heroConfig = {
-  "sobre": "Comecei meus estudos em Tecnologia da Informação aos 15 anos de idade e iniciei minha atuação profissional na área aos 19 anos. Ao longo dessa trajetória, passei por hardware, redes, suporte e infraestrutura, e hoje atuo como analista de infraestrutura e banco de dados. Paralelamente, venho aprofundando meus conhecimentos em desenvolvimento back-end, com foco em Java e Spring Boot.",
+  "sobre": "Atuo como Analista de Infraestrutura e Banco de Dados. Minha trajetória em Tecnologia da Informação começou com estudos aos 15 anos e atuação profissional aos 19. Desde então, passei por hardware, redes, suporte e infraestrutura. Este portfólio reúne os conhecimentos e cursos que construí ao longo desse percurso, além dos temas que estudo e pesquiso atualmente, com foco em desenvolvimento back-end Java, Spring Boot e práticas de DevOps.",
   "secoes": [
     {
       "id": "atual",
-      "titulo": "Onde estou hoje",
-      "texto": "Um registro dos meus estudos, pesquisas e áreas de aprofundamento atuais em Tecnologia da Informação. Aqui reúno conhecimentos que venho desenvolvendo e tecnologias que fazem parte da minha evolução profissional.",
+      "titulo": "Estudos e pesquisas atuais",
+      "texto": "Nesta seção, apresento os temas que estou estudando e pesquisando no momento. Reúno cursos e conhecimentos em desenvolvimento de software, Java, DevOps, SRE e Platform Engineering como parte da minha trajetória de aprendizado em Tecnologia da Informação.",
       "colunas": 3,
       "cards": [
         {
@@ -53,39 +53,39 @@ const heroConfig = {
     {
       "id": "trajetoria",
       "titulo": "Minha trajetória em TI",
-      "texto": "Um registro da minha caminhada profissional na Tecnologia da Informação, reunindo cursos, certificações e conhecimentos adquiridos em diferentes etapas da minha carreira. Da área técnica e infraestrutura à programação, cada etapa contribuiu para minha formação profissional.",
+      "texto": "Um registro da minha trajetória de aprendizagem em Tecnologia da Informação, reunindo cursos, certificações e conhecimentos adquiridos em diferentes etapas. Da área técnica e infraestrutura à programação, cada etapa contribuiu para minha formação.",
       "colunas": 2,
       "cards": [
         {
           "id": "historico_hardware",
           "categoria": "historico_hardware",
           "titulo": "Hardware e suporte",
-          "subtitulo": "Experiência prática em suporte e hardware",
-          "descricao": "Hardware, manutenção, diagnóstico e suporte técnico em computadores e notebooks.",
+          "subtitulo": "Cursos e conhecimentos de hardware e suporte",
+          "descricao": "Formação em montagem, manutenção, diagnóstico e suporte técnico de computadores e notebooks.",
           "botao": "Ver certificados"
         },
         {
           "id": "historico_sistemas",
           "categoria": "historico_sistemas",
           "titulo": "Sistemas e servidores",
-          "subtitulo": "Sistemas, servidores e virtualização",
-          "descricao": "Administração de sistemas, servidores, virtualização e ambientes em nuvem.",
+          "subtitulo": "Cursos em sistemas, servidores e virtualização",
+          "descricao": "Estudos em sistemas operacionais, administração de servidores, virtualização e ambientes em nuvem.",
           "botao": "Ver certificados"
         },
         {
           "id": "historico_redes",
           "categoria": "historico_redes",
           "titulo": "Redes e segurança",
-          "subtitulo": "Conectividade e fundamentos de segurança",
-          "descricao": "Experiência com conectividade, redes locais e remotas e fundamentos de segurança.",
+          "subtitulo": "Cursos em conectividade e segurança",
+          "descricao": "Estudos em redes locais e remotas, conectividade e fundamentos de segurança.",
           "botao": "Ver certificados"
         },
         {
           "id": "historico_programacao",
           "categoria": "historico_programacao",
           "titulo": "Programação",
-          "subtitulo": "Desenvolvimento e lógica",
-          "descricao": "Estudos e experiências práticas em lógica de programação, desenvolvimento de aplicações e bancos de dados, utilizando Python, JavaScript, C, Delphi, PHP, SQL e Git.",
+          "subtitulo": "Cursos e estudos em desenvolvimento",
+          "descricao": "Cursos e estudos de lógica de programação, desenvolvimento de aplicações e bancos de dados, com Python, JavaScript, C, Delphi, PHP, SQL e Git.",
           "botao": "Ver certificados"
         }
       ]

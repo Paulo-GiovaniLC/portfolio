@@ -81,7 +81,7 @@ function Hero() {
             <div className={styles.tituloSecao}>
               <div>
                 <span className={styles.etiquetaSecao}>
-                  {secao.id === "atual" ? "Foco atual" : secao.id === "trajetoria" ? "Trajetória" : "Formação"}
+                  {secao.id === "atual" ? "Estudos atuais" : secao.id === "trajetoria" ? "Trajetória" : "Formação"}
                 </span>
                 <h3 id={`secao-${secao.id}`}>{secao.titulo}</h3>
               </div>
