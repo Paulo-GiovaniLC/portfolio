@@ -217,11 +217,11 @@ function Modal({
           <div className={styles.vazio}>
             <span aria-hidden="true">◇</span>
 
-            <h3>Em breve por aqui</h3>
+            <h3>{card.statusSemConteudo || "Em estudo e pesquisa"}</h3>
 
-            <p>
-              Esta seção ainda não tem itens. Volte em breve para
-              ver as novidades.
+            <p id="modal-informacoes">
+              Os registros desta área serão reunidos aqui conforme os estudos
+              e projetos avancem.
             </p>
           </div>
         ) : (

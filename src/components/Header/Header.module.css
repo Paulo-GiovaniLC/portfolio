@@ -33,15 +33,17 @@
   color: var(--text-primary);
 }
 
-.marcaFoto {
-  display: block;
+.marcaIcone {
+  display: grid;
   flex: 0 0 38px;
+  place-items: center;
   width: 38px;
   height: 38px;
-  border: 2px solid var(--image-border);
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center 20%;
+  border: 1px solid var(--image-border);
+  border-radius: 11px;
+  background: var(--bg-card);
+  color: var(--accent-cyan);
+  font-size: 1rem;
 }
 
 .marca small {
@@ -415,24 +417,16 @@
   font-size: 1.05rem;
 }
 
-.javascript {
-  --tech: #f7df1e;
-}
-
-.typescript {
-  --tech: #3b8be0;
-}
-
-.react {
-  --tech: #61dafb;
-}
-
 .java {
   --tech: #f89820;
 }
 
 .spring {
   --tech: #6db33f;
+}
+
+.devops {
+  --tech: var(--accent-green);
 }
 
 /* ---------- Responsivo ---------- */

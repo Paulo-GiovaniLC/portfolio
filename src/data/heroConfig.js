@@ -1,6 +1,6 @@
 /* Seções e cards da página. "categoria" é o nome da pasta em public/. */
 const heroConfig = {
-  "sobre": "Atuo como Analista de Infraestrutura e Banco de Dados. Minha trajetória em Tecnologia da Informação começou com estudos aos 15 anos e atuação profissional aos 19. Desde então, passei por hardware, redes, suporte e infraestrutura. Este portfólio reúne os conhecimentos e cursos que construí ao longo desse percurso, além dos temas que estudo e pesquiso atualmente, com foco em desenvolvimento back-end Java, Spring Boot e práticas de DevOps.",
+  "sobre": "Atuo como Analista de Infraestrutura e Banco de Dados e estou direcionando minha trajetória para DevOps e desenvolvimento back-end Java com Spring Boot. Comecei meus estudos em Tecnologia da Informação aos 15 anos e minha atuação profissional na área aos 19. Este portfólio reúne os cursos e conhecimentos que construí ao longo desse percurso, além dos temas que estudo e pesquiso atualmente para essa transição.",
   "secoes": [
     {
       "id": "atual",
@@ -30,7 +30,8 @@ const heroConfig = {
           "titulo": "Engenharia DevOps",
           "subtitulo": "Infraestrutura, automação e entrega contínua",
           "descricao": "Estudos práticos em containers, automação, cloud e integração contínua.",
-          "botao": "Ver certificados"
+          "botao": "Ver certificados",
+          "statusSemConteudo": "Em curso"
         },
         {
           "id": "atuais_sre",
@@ -38,7 +39,8 @@ const heroConfig = {
           "titulo": "Site Reliability Engineering",
           "subtitulo": "Confiabilidade e disponibilidade",
           "descricao": "Estudos em confiabilidade, observabilidade e operação de sistemas.",
-          "botao": "Ver certificados"
+          "botao": "Ver certificados",
+          "statusSemConteudo": "Em curso"
         },
         {
           "id": "atuais_platform",
@@ -46,7 +48,8 @@ const heroConfig = {
           "titulo": "Platform Engineering",
           "subtitulo": "Plataformas internas e infraestrutura",
           "descricao": "Estudos em plataformas internas, automação e produtividade de desenvolvimento.",
-          "botao": "Ver certificados"
+          "botao": "Ver certificados",
+          "statusSemConteudo": "Em curso"
         }
       ]
     },
@@ -110,7 +113,8 @@ const heroConfig = {
           "titulo": "Projetos",
           "subtitulo": "Experiências práticas",
           "descricao": "Projetos práticos que integram desenvolvimento de software, bancos de dados, infraestrutura e automação, demonstrando a aplicação dos conhecimentos adquiridos ao longo da minha trajetória.",
-          "botao": "Ver projetos"
+          "botao": "Ver projetos",
+          "statusSemConteudo": "Em estudo e pesquisa"
         }
       ]
     }
