@@ -155,4 +155,4 @@ jobs:
             -o StrictHostKeyChecking=yes \
             -o ConnectTimeout=20 \
             "$VPS_USER@$VPS_HOST" \
-            "export DOCKER_CONFIG=\$(mktemp -d); trap 'test ! -f \"\$DOCKER_CONFIG/config.json\" || unlink \"\$DOCKER_CONFIG/config.json\"; rmdir \"\$DOCKER_CONFIG\"' EXIT; DEPLOY_SHA='$DEPLOY_SHA'; DEPLOY_TAG=\"sha-\${DEPLOY_SHA:0:7}\"; sed -i -E \"s#(ghcr.io/paulo-giovanilc/portfolio):(latest|sha-[0-9a-f]+)#\\1:\${DEPLOY_TAG}#g\" /opt/pgsys/projects/portfolio/deploy.sh; bash /opt/pgsys/projects/portfolio/deploy.sh"
+            "export DOCKER_CONFIG=\$(mktemp -d); trap 'test ! -f \"\$DOCKER_CONFIG/config.json\" || unlink \"\$DOCKER_CONFIG/config.json\"; rmdir \"\$DOCKER_CONFIG\"' EXIT; DEPLOY_SHA='$DEPLOY_SHA'; sed -i \"s/:latest/:sha-\${DEPLOY_SHA:0:7}/g\" /opt/pgsys/projects/portfolio/deploy.sh; bash /opt/pgsys/projects/portfolio/deploy.sh"
